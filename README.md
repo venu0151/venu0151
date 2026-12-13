@@ -47,4 +47,32 @@ Here are some ideas to get you started:
 - 📫 How to reach me: ...
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
--->
+-->---
+
+## 💻 Programming Languages
+
+<p>
+  <img src="https://skillicons.dev/icons?i=python" />
+</p>
+
+Python
+## 🌐 Web Technologies
+
+<p>
+  <img src="https://skillicons.dev/icons?i=html,css,js" />
+</p>
+## 🗄️ Databases
+
+<p>
+  <img src="https://skillicons.dev/icons?i=mysql,postgres,supabase" />
+</p>
+## ⚙️ Frameworks & Backend
+
+<p>
+  <img src="https://skillicons.dev/icons?i=fastapi" />
+</p>
+## 🛠️ Tools & Technologies
+
+<p>
+  <img src="https://skillicons.dev/icons?i=vscode,git,github" />
+</p>
