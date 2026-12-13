@@ -61,16 +61,19 @@ Python
 <p>
   <img src="https://skillicons.dev/icons?i=html,css,js" />
 </p>
+
 ## 🗄️ Databases
 
 <p>
   <img src="https://skillicons.dev/icons?i=mysql,postgres,supabase" />
 </p>
+
 ## ⚙️ Frameworks & Backend
 
 <p>
   <img src="https://skillicons.dev/icons?i=fastapi" />
 </p>
+
 ## 🛠️ Tools & Technologies
 
 <p>
