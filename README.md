@@ -1,4 +1,38 @@
-## Hi there 👋
+Hi there 👋, I'm Venu!
+
+💻 Aspiring Software Engineer | AIML Engineering Student
+
+I'm an engineering student specializing in Artificial Intelligence and Machine Learning, interested in software development, problem-solving, and building practical applications.
+
+👨‍💻 About Me
+
+- 🎓 Artificial Intelligence and Machine Learning Engineering Student
+- 🐍 Learning Python and Data Structures & Algorithms
+- 🌱 Exploring Backend Development, APIs and AI
+- 🚀 Building projects to improve my development skills
+- 🎯 Preparing for Software Engineer opportunities
+
+🛠️ Technical Skills
+
+Languages: Python, java
+
+Backend: FastAPI, REST APIs
+
+Database: Supabase
+
+Tools: VS Code, Git, GitHub
+
+🚀 Projects
+
+Chamundeshwari Agro
+
+- Working on a product-based website.
+- Using Supabase for product data and admin authentication.
+- Exploring FastAPI for backend development.
+
+📫 Connect With Me
+
+- GitHub: https://github.com/venu0151
 
 <!--
 **venu0151/venu0151** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
